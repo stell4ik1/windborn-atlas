@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@hono/node-server": "^2.2.0",
+    "@playwright/test": "^1.66.1",
+    "esbuild": "^0.28.2",
+    "hono": "^5.0.6",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+*.sqlite*
+*.log
+*.mp4
+.env*
+*.local
+map-review/
+world/*.jpg
+world/world.png
+preview/*
+!preview/wb_wings.png
+__pycache__/
+*.zip
+*.bundle
